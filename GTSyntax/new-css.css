@@ -1,0 +1,77 @@
+html {
+  scroll-behavior: smooth;
+}
+*,
+body{
+
+    scroll-behavior: smooth !important;
+    margin: 0%;
+    padding: 0%;
+    list-style: none !important;
+}
+
+.footer_logo {
+    width: 8rem !important;
+    height: 2.5rem !important;
+}
+.choose-btn-container{
+    width: 100%;
+    height: auto;
+    display: grid;
+    place-items: center;
+
+}
+.choose_plan_btn_active{
+    background-color: black !important;
+    color: white !important;
+}
+.choose_plan_btn_active:hover{
+    background-color: #c9c9df !important;
+    color: black !important;
+}
+.choose-btn-frame{
+    border-radius: 50%;
+    width: 9rem;
+    height: 9rem;
+    display: grid;
+    place-items: center;
+    transform: translateY(5.8rem);
+    border: 1px solid black;
+    background-color: #F6F6F6;
+}
+.contact-page-icon-box:hover .contact-page-icon{
+    color: #F6F6F6 !important;
+}
+
+
+.icon-box-description{
+    padding-bottom: 2rem !important;
+}
+
+.price_card-line{
+    background-color: black !important; 
+    color: #000000; 
+    height: 2px;
+}
+
+.about_us_moudel_image {
+    width: auto;
+    height: 51.5vh !important;
+}
+
+/* Optional: Responsive adjustments for small screens */
+@media (max-width: 768px) {
+    .about_us_moudel_image {
+        height: 60vh !important;
+    }
+}
+
+@media (max-width: 480px) {
+    .about_us_moudel_image {
+        height: 30vh !important;
+    }
+}
+
+.navbar-contect:hover{
+    text-decoration: underline;
+}
